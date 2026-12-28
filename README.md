@@ -5,7 +5,7 @@ Bản mẫu Streamlit cho bài tập lớn môn Công nghệ tài chính: tính 
 > Đây là bản mô phỏng phục vụ học tập, không phải ứng dụng chính thức của Viettel. Dữ liệu, tên người, tên cửa hàng
 > và giao dịch đều là giả định. Ứng dụng không kết nối hệ thống thanh toán và không thu thập OTP hay sinh trắc học thật.
 
-![Giao diện khi một giao dịch bị giữ](docs/screenshot.png)
+
 
 ## Chạy trên máy
 
@@ -59,14 +59,14 @@ Giao dịch nhận nhãn của quy tắc đầu tiên thỏa mãn:
 | Tệp | Nội dung |
 |---|---|
 | `app.py` | Điểm khởi chạy, bố cục hai cột |
-| `guard/engine.py` | Lõi xử lý: làm sạch, ba chỉ số, phân loại, thông báo, đánh giá. Không phụ thuộc Streamlit |
-| `guard/data.py` | Đọc dữ liệu, khai báo kịch bản |
-| `guard/testcases.py` | 13 ca kiểm thử của báo cáo |
-| `guard/state.py` | Trạng thái phiên và luồng nghiệp vụ (thanh toán, giữ, mở giữ, khóa) |
-| `guard/phone.py` | Các màn hình điện thoại |
-| `guard/panels.py`, `guard/charts.py` | Bảng điều khiển và biểu đồ |
-| `guard/styles.py` | CSS |
-| `data/` | Dữ liệu mô phỏng: 313 dòng thô, 305 hợp lệ, 8 bản ghi lỗi |
+| `engine.py` | Lõi xử lý: làm sạch, ba chỉ số, phân loại, thông báo, đánh giá. Không phụ thuộc Streamlit |
+| `data.py` | Đọc dữ liệu, khai báo kịch bản |
+| `testcases.py` | 13 ca kiểm thử của báo cáo |
+| `state.py` | Trạng thái phiên và luồng nghiệp vụ (thanh toán, giữ, mở giữ, khóa) |
+| `phone.py` | Các màn hình điện thoại |
+| `panels.py`, `charts.py` | Bảng điều khiển và biểu đồ |
+| `styles.py` | CSS |
+| `viettel_money_du_lieu_dau_vao.xlsx` | Dữ liệu mô phỏng: 313 dòng thô, 305 hợp lệ, 8 bản ghi lỗi |
 | `tests/` | Kiểm thử lõi xử lý và luồng giao diện |
 
 ## Kiểm thử

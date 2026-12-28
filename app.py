@@ -1,8 +1,18 @@
 """Điểm khởi chạy Streamlit:  streamlit run app.py"""
 import streamlit as st
 
-from guard import panels, phone, state
-from guard.styles import CSS
+import panels
+import phone
+import state
+from styles import CSS
+
+# Giao diện thiết kế cho nền sáng; đặt tại đây phòng khi thiếu .streamlit/config.toml
+for key, value in {"base": "light", "primaryColor": "#E4002B", "backgroundColor": "#F6F5F7",
+                   "secondaryBackgroundColor": "#FFFFFF", "textColor": "#1D1D22"}.items():
+    try:
+        st._config.set_option(f"theme.{key}", value)
+    except Exception:  # API nội bộ, có thể đổi ở phiên bản sau
+        break
 
 st.set_page_config(page_title="Cảnh báo & Ngân sách thông minh", page_icon=":material/shield:", layout="wide")
 st.html(CSS)
