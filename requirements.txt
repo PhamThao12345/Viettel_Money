@@ -1,6 +1,0 @@
-streamlit>=1.69,<2
-pandas>=2.2
-numpy>=1.26
-altair>=5.4
-openpyxl>=3.1
-segno>=1.6
